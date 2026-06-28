@@ -1,0 +1,464 @@
+/* =====================
+   VARIÁVEIS (PADRÃO)
+===================== */
+:root {
+    --bg-main: #0f1115;
+    --bg-secondary: #1a1d23;
+    --bg-hover: #21252b;
+    --bg-input: #121417;
+
+    --border-color: #2a2f38;
+
+    --text-main: #e4e6eb;
+    --text-secondary: #9aa4b2;
+    --text-white: #ffffff;
+
+    --primary: #4f8cff;
+    --danger: #ff4d4f;
+    --warning: #f0ad4e;
+    --success: #2ecc71;
+}
+
+/* =====================
+   BASE
+===================== */
+body,
+#content,
+#content-wrapper,
+.container-fluid {
+    background-color: var(--bg-main);
+    color: var(--text-main);
+}
+
+/* =====================
+   NAVBAR / TOPO
+===================== */
+.topbar {
+    background-color: var(--bg-secondary) !important;
+    border-bottom: 1px solid var(--border-color);
+}
+
+/* busca */
+.navbar-search .form-control {
+    background-color: var(--bg-input) !important;
+    border: 1px solid var(--border-color) !important;
+    color: var(--text-main) !important;
+}
+
+.navbar-search .form-control::placeholder {
+    color: #8b949e !important;
+}
+
+.navbar-search .form-control:focus {
+    border-color: var(--primary) !important;
+    color: var(--text-white) !important;
+    box-shadow: none !important;
+}
+
+.navbar-search .btn {
+    background-color: var(--bg-secondary) !important;
+    border: 1px solid var(--border-color) !important;
+}
+
+.navbar-search .btn:hover {
+    background-color: var(--bg-hover) !important;
+}
+
+/* =====================
+   SIDEBAR
+===================== */
+.sidebar {
+    background: #16181d !important;
+}
+
+.sidebar .nav-link {
+    color: #c9d1d9;
+}
+
+.sidebar .nav-item.active .nav-link,
+.sidebar .nav-link:hover {
+    background-color: var(--bg-hover);
+    color: var(--text-white);
+}
+
+/* =====================
+   CARDS
+===================== */
+.card {
+    background-color: var(--bg-secondary);
+    border: 1px solid var(--border-color);
+}
+
+.card-header {
+    background-color: #1f232a;
+    border-bottom: 1px solid var(--border-color);
+}
+
+/* =====================
+   TABELAS
+===================== */
+.table {
+    background-color: var(--bg-secondary);
+    color: var(--text-main);
+}
+
+.table thead th {
+    background-color: #20242c;
+    color: var(--text-white);
+}
+
+.table-bordered,
+.table-bordered th,
+.table-bordered td {
+    border-color: var(--border-color);
+}
+
+/* =====================
+   FORMULÁRIOS
+===================== */
+.form-control {
+    background-color: var(--bg-secondary);
+    border: 1px solid var(--border-color);
+    color: var(--text-main);
+}
+
+.form-control:focus {
+    border-color: var(--primary);
+    color: var(--text-white);
+    background-color: var(--bg-secondary);
+    box-shadow: none;
+}
+
+/* Select styling */
+select.form-control {
+    appearance: none;
+    background-image: url("data:image/svg+xml;charset=UTF-8,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23e4e6eb' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3e%3cpolyline points='6 9 12 15 18 9'%3e%3c/polyline%3e%3c/svg%3e");
+    background-repeat: no-repeat;
+    background-position: right 0.75rem center;
+    background-size: 16px 12px;
+    padding-right: 2.5rem;
+}
+
+/* =====================
+   DROPDOWN
+===================== */
+.dropdown-menu {
+    background-color: var(--bg-secondary);
+    border: 1px solid var(--border-color);
+}
+
+.dropdown-item {
+    color: var(--text-main);
+}
+
+.dropdown-item:hover {
+    background-color: var(--bg-hover);
+    color: var(--text-white);
+}
+
+/* =====================
+   LISTAS / FOOTER
+===================== */
+.list-group-item {
+    background-color: var(--bg-secondary);
+    border-color: var(--border-color);
+}
+
+footer.sticky-footer {
+    background-color: var(--bg-secondary) !important;
+    border-top: 1px solid var(--border-color);
+    color: var(--text-secondary);
+}
+
+/* =====================
+   BADGES (ALERTAS) - Atualizado para Bootstrap 5
+===================== */
+.bg-danger {
+    background-color: var(--danger) !important;
+}
+
+.bg-warning {
+    background-color: var(--warning) !important;
+    color: #111 !important;
+}
+
+.bg-success {
+    background-color: var(--success) !important;
+}
+
+/* =====================
+   MODAL
+===================== */
+.modal-content {
+    background-color: var(--bg-secondary);
+    border: 1px solid var(--border-color);
+}
+
+.modal-header,
+.modal-footer {
+    border-color: var(--border-color);
+}
+
+/* =====================
+   LIGHT MODE OVERRIDES
+===================== */
+.light-mode {
+    --bg-main: #ffffff;
+    --bg-secondary: #f8f9fa;
+    --bg-hover: #e9ecef;
+    --bg-input: #ffffff;
+
+    --border-color: #dee2e6;
+
+    --text-main: #212529;
+    --text-secondary: #6c757d;
+    --text-white: #ffffff;
+
+    --primary: #007bff;
+    --danger: #dc3545;
+    --warning: #ffc107;
+    --success: #28a745;
+}
+
+.light-mode .sidebar {
+    background: #f8f9fa !important;
+    border-right: 1px solid var(--border-color);
+}
+
+.light-mode .sidebar .nav-link {
+    color: var(--text-main);
+}
+
+.light-mode .sidebar .nav-item.active .nav-link,
+.light-mode .sidebar .nav-link:hover {
+    background-color: var(--bg-hover);
+    color: var(--text-main);
+}
+
+.light-mode .topbar {
+    background-color: var(--bg-main) !important;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.light-mode .card {
+    background-color: var(--bg-main);
+    border: 1px solid var(--border-color);
+}
+
+.light-mode .card-header {
+    background-color: var(--bg-secondary);
+    border-bottom: 1px solid var(--border-color);
+}
+
+.light-mode .table {
+    background-color: var(--bg-main);
+    color: var(--text-main);
+}
+
+.light-mode .table thead th {
+    background-color: var(--bg-secondary);
+    color: var(--text-main);
+}
+
+.light-mode .form-control {
+    background-color: var(--bg-secondary);
+    border: 1px solid var(--border-color);
+    color: var(--text-main);
+}
+
+.light-mode select.form-control {
+    background-image: url("data:image/svg+xml;charset=UTF-8,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23212529' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3e%3cpolyline points='6 9 12 15 18 9'%3e%3c/polyline%3e%3c/svg%3e");
+}
+
+.light-mode .dropdown-menu {
+    background-color: var(--bg-main);
+    border: 1px solid var(--border-color);
+}
+
+.light-mode .dropdown-item {
+    color: var(--text-main);
+}
+
+.light-mode .dropdown-item:hover {
+    background-color: var(--bg-hover);
+    color: var(--text-main);
+}
+
+.light-mode .list-group-item {
+    background-color: var(--bg-main);
+    border-color: var(--border-color);
+}
+
+.light-mode .modal-content {
+    background-color: var(--bg-main);
+    border: 1px solid var(--border-color);
+}
+
+/* Notifications */
+.app-notifications {
+    position: fixed;
+    top: 0.75rem;
+    right: 0.75rem;
+    z-index: 2000;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    pointer-events: none;
+    width: min(320px, calc(100vw - 1.5rem));
+}
+
+.app-notification {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.6rem;
+    width: 100%;
+    padding: 0.65rem 0.75rem;
+    border-radius: 0.6rem;
+    background: rgba(26, 29, 35, 0.96);
+    border: 1px solid var(--border-color);
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.2);
+    color: var(--text-main);
+    opacity: 0;
+    transform: translateY(-6px);
+    transition: opacity 0.18s ease, transform 0.18s ease;
+    pointer-events: auto;
+}
+
+.app-notification.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.app-notification.success {
+    border-color: rgba(46, 204, 113, 0.35);
+}
+
+.app-notification.error {
+    border-color: rgba(255, 77, 79, 0.35);
+}
+
+.app-notification.warning {
+    border-color: rgba(240, 173, 78, 0.35);
+}
+
+.app-notification.info {
+    border-color: rgba(79, 140, 255, 0.35);
+}
+
+.app-notification__icon {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    width: 1.15rem;
+    height: 1.15rem;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.1);
+    font-weight: 700;
+    font-size: 0.82rem;
+    flex-shrink: 0;
+    margin-top: 0.08rem;
+}
+
+.app-notification__content {
+    display: flex;
+    flex-direction: column;
+    gap: 0.1rem;
+    flex: 1;
+}
+
+.app-notification__content strong {
+    font-size: 0.9rem;
+}
+
+.app-notification__content p {
+    margin: 0;
+    font-size: 0.82rem;
+    color: var(--text-secondary);
+    line-height: 1.25;
+}
+
+.app-notification__close {
+    background: transparent;
+    border: 0;
+    color: var(--text-secondary);
+    font-size: 1rem;
+    padding: 0;
+    cursor: pointer;
+}
+
+.status-message {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    padding: 0.35rem 0.6rem;
+    border-radius: 0.45rem;
+    background: rgba(255, 255, 255, 0.04);
+    color: var(--text-secondary);
+    font-size: 0.84rem;
+    margin: 0.15rem 0;
+    width: fit-content;
+}
+
+.table-status-cell {
+    text-align: center;
+}
+
+.status-message.loading {
+    color: var(--text-main);
+}
+
+.status-message.error {
+    color: var(--danger);
+}
+
+.status-message__spinner {
+    display: inline-block;
+    width: 0.8rem;
+    height: 0.8rem;
+    border: 2px solid rgba(255,255,255,0.2);
+    border-top-color: var(--primary);
+    border-radius: 50%;
+    animation: spin 0.8s linear infinite;
+}
+
+.status-message__icon {
+    font-weight: 700;
+}
+
+@keyframes spin {
+    to { transform: rotate(360deg); }
+}
+
+/* Theme toggle button */
+#themeToggle {
+    background-color: transparent !important;
+    border: 1px solid var(--border-color) !important;
+    box-shadow: none !important;
+    color: var(--text-main) !important;
+}
+
+#themeToggle:hover {
+    background-color: var(--bg-hover) !important;
+    border-color: var(--primary) !important;
+}
+
+#themeToggle:focus {
+    box-shadow: none !important;
+    background-color: transparent !important;
+}
+
+.light-mode #themeToggle {
+    border-color: #dee2e6 !important;
+    color: #6c757d !important;
+}
+
+.light-mode #themeToggle:hover {
+    background-color: #f0f0f0 !important;
+    border-color: #007bff !important;
+}
+
+.light-mode footer.sticky-footer {
+    background-color: var(--bg-main) !important;
+    border-top: 1px solid var(--border-color);
+    color: var(--text-secondary);
+}
